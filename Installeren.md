@@ -17,23 +17,24 @@ De makkelijkste route. Je hebt Claude Pro of hoger nodig en de Claude-app voor M
 
 *Klik op de afbeelding voor de video van 10 seconden.*
 
-1. Open in de zijbalk links **Customize** en ga naar het tabblad **Plugins**.
-2. Klik op **Add** en kies **Add marketplace**.
-3. Kies **Add from a repository** en vul in: `Rellicon/kennisbasis`
-4. Installeer **kennisbasis** uit de lijst die verschijnt.
+1. Klik linksonder op je naam en kies **Instellingen**.
+2. Ga naar **Plug-ins**.
+3. Klik rechtsboven op **Voeg toe** en kies **Voeg marketplace toe**.
+4. Vul bij URL in: `Rellicon/kennisbasis`. Laat **Automatisch synchroniseren** aan en klik op **Synchroniseer**.
+5. Installeer **Kennisbasis** onder "Uit marketplaces die je hebt toegevoegd".
 
 De plugin hoort nu bij je Claude-account. Je kunt dit ook op claude.ai in je browser doen; het resultaat is hetzelfde.
 
-**Beginnen.** Gebruik daarvoor het tabblad **Code** in de Claude-app:
+**Beginnen.** Gebruik daarvoor **Claude Code** in de Claude-app:
 
-5. Open het tabblad **Code** en kies een map om in te werken, bijvoorbeeld je thuismap.
-6. Typ `/kennisbasis:kennis-intro` en volg de vragen.
+6. Open **Claude Code** (in de zijbalk, of het tabblad Code) en kies een map om in te werken, bijvoorbeeld je thuismap.
+7. Typ `/kennisbasis:kennis-intro` en volg de vragen.
 
-Waarom het tabblad Code: daar kan Claude bij een map op je computer en bij het instructiebestand dat elk gesprek wordt gelezen. De plugin staat ook in de gewone chat, maar daar draait Claude in de cloud en kan het niet bij je vault. Cowork kan bij mappen die je aanwijst, maar is met de kennisbasis nog niet getest.
+Waarom Claude Code: daar kan Claude bij een map op je computer en bij het instructiebestand dat elk gesprek wordt gelezen. De plugin staat ook in de gewone chat, maar daar draait Claude in de cloud en kan het niet bij je vault. Cowork kan bij mappen die je aanwijst, maar is met de kennisbasis nog niet getest.
 
-Zie je de plugin niet in Code, werk de Claude-app dan bij en start hem opnieuw.
+Zie je de plugin niet in Claude Code, werk de Claude-app dan bij en start hem opnieuw.
 
-Komt er een nieuwe versie, open dan weer **Customize**, **Plugins** en klik bij de marketplace op **Update**.
+Met **Automatisch synchroniseren** aan krijg je een nieuwe versie vanzelf.
 
 ## Claude Code in de terminal
 
