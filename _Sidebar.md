@@ -1,10 +1,12 @@
 **[Kennisbasis](Home)**
 
-- [Voor wie](Voor-wie)
-- [Wat heb je nodig](Wat-heb-je-nodig)
-- [Installeren](Installeren)
-- [Commando's](Commandos)
-- [De vault](De-vault)
-- [Back-up](Back-up)
+- [Who is it for](Who-is-it-for)
+- [What you need](What-you-need)
+- [Installation](Installation)
+- [Commands](Commands)
+- [The vault](The-vault)
+- [Backup](Backup)
 - [Privacy](Privacy)
-- [Verwijderen](Verwijderen)
+- [Uninstall](Uninstall)
+
+[Nederlands](Nederlands)

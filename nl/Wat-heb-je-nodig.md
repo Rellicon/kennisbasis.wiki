@@ -1,5 +1,7 @@
 # Wat heb je nodig
 
+[English](What-you-need) | **Nederlands**
+
 **Een AI-programma dat bij de bestanden op je computer kan.** De vault is een map op je eigen computer. De gewone chat in je browser (claude.ai, chatgpt.com, gemini.google.com, chat.mistral.ai) draait in de cloud en kan daar niet bij.
 
 | Je gebruikt | Programma | Waar te vinden | Abonnement |

@@ -1,32 +1,36 @@
-# Kennisbasis voor je AI-assistent
+# Kennisbasis for your AI assistant
 
-Een kleine uitbreiding die je AI-assistent een eigen notitieboek geeft: de **vault**. Daarmee kan de assistent bij een nieuw gesprek teruglezen wie je bent, wat je doet en waar je kennis staat. Het werkt met Claude, ChatGPT, Gemini en Mistral.
+**English** | [Nederlands](Nederlands)
 
-Gemaakt door Wim Wessels, op basis van hoe hij zelf dagelijks met AI werkt.
+A small extension that gives your AI assistant a notebook of its own: the **vault**. At the start of every new conversation, the assistant can read back who you are, what you do and where your knowledge lives. It works with Claude, ChatGPT, Gemini and Mistral.
 
-## Waarom
+Made by Wim Wessels, based on how he works with AI every day.
 
-Ingebouwd geheugen verschilt per AI-programma en bewaart niet vanzelf alle projectdetails. Met een eigen kennisbank houd je zelf controle over de context die je tussen gesprekken meeneemt.
+The skills and the vault template are in Dutch for now. Folder names such as `Klanten` (clients) and `Projecten` (projects) are explained on [The vault](The-vault).
 
-Het eerste advies dat ik iedereen geef: **structureer je kennis, en zorg dat je AI-assistent bij elke sessie weet wie je bent, wat je doet en waar die informatie kan vinden.**
+## Why
 
-Deze kennisbasis regelt dat met drie afspraken:
+Built-in memory differs per AI program and does not keep every project detail on its own. With a knowledge base of your own, you control the context you carry from one conversation to the next.
 
-1. **De assistent krijgt een eigen notitieboek, de vault.** Een gewone map met tekstbestanden. Daarin staat wie je bent, waar je aan werkt en wat er besloten is.
-2. **Het geheugen van de assistent bevat alleen wegwijzers.** Een regel per project: waar het staat en wat de volgende stap is. De kennis zelf staat in de vault. Zo blijft het geheugen klein en de kennis vindbaar.
-3. **Je bestanden blijven waar ze zijn.** Documenten, offertes en foto's staan in je eigen mappen. De vault verwijst ernaar.
+The first advice I give everyone: **structure your knowledge, and make sure your AI assistant knows at every session who you are, what you do and where to find that information.**
 
-Omdat de vault gewone tekst is, zit je niet vast aan een aanbieder. Stap je over van ChatGPT naar Claude of andersom, dan neem je je kennis mee. Gebruik je er meer naast elkaar, dan delen ze dezelfde vault.
+Kennisbasis arranges that with three agreements:
 
-## Waar vind je wat
+1. **The assistant gets a notebook of its own, the vault.** An ordinary folder with text files. It holds who you are, what you work on and what has been decided.
+2. **The assistant's memory holds only signposts.** One line per project: where it lives and what the next step is. The knowledge itself is in the vault. That keeps the memory small and the knowledge findable.
+3. **Your files stay where they are.** Documents, quotes and photos stay in your own folders. The vault points to them.
 
-| Pagina | Waarover |
+Because the vault is plain text, you are not tied to one provider. Switch from ChatGPT to Claude or the other way around, and your knowledge comes with you. Use several side by side, and they share the same vault.
+
+## Where to find what
+
+| Page | About |
 |---|---|
-| [Voor wie](Voor-wie) | Voor wie de kennisbasis bedoeld is, en voor wie niet |
-| [Wat heb je nodig](Wat-heb-je-nodig) | Welk AI-programma, welk abonnement en welk gereedschap |
-| [Installeren](Installeren) | Stap voor stap, per programma |
-| [Commando's](Commandos) | Wat elk commando doet, en de wekelijkse controle |
-| [De vault](De-vault) | Hoe het notitieboek eruitziet en waar de instellingen staan |
-| [Back-up](Back-up) | Een cloudmap of een privé GitHub-repository |
-| [Privacy](Privacy) | Wat er naar je AI-aanbieder gaat |
-| [Verwijderen](Verwijderen) | De kennisbasis weghalen zonder je vault kwijt te raken |
+| [Who is it for](Who-is-it-for) | Who Kennisbasis is meant for, and who it is not |
+| [What you need](What-you-need) | Which AI program, which subscription and which tools |
+| [Installation](Installation) | Step by step, per program |
+| [Commands](Commands) | What each command does, and the weekly check |
+| [The vault](The-vault) | What the notebook looks like and where the settings are |
+| [Backup](Backup) | A cloud folder or a private GitHub repository |
+| [Privacy](Privacy) | What goes to your AI provider |
+| [Uninstall](Uninstall) | Removing Kennisbasis without losing your vault |

@@ -1,5 +1,7 @@
 # Commando's
 
+[English](Commands) | **Nederlands**
+
 | Commando | Wanneer | Wat het doet |
 |---|---|---|
 | `/kennis-intro` | Een keer, bij de start | Legt uit hoe het werkt, vraagt waar de vault komt, wie je bent en hoe je je werk indeelt, en richt alles in |

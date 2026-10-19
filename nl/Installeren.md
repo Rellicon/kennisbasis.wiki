@@ -1,5 +1,7 @@
 # Installeren
 
+[English](Installation) | **Nederlands**
+
 Kies je programma:
 
 - [Claude via de Claude-app](#claude-via-de-claude-app) (makkelijkst)

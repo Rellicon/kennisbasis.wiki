@@ -1,5 +1,7 @@
 # Voor wie
 
+[English](Who-is-it-for) | **Nederlands**
+
 Voor particulieren en eenpitters: iedereen die alleen werkt en de eigen kennis wil vastleggen. De vault staat op je eigen computer en is van jou en je AI-assistent.
 
 Werk je in een team of een organisatie, dan is dit niet de juiste aanpak. Kennis die je collega's ook nodig hebben, hoort op een gedeelde plek waar iedereen bij kan, niet in het notitieboek van een persoonlijke assistent.

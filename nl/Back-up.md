@@ -1,5 +1,7 @@
 # Back-up
 
+[English](Backup) | **Nederlands**
+
 De intro vraagt welke back-up je wilt. Er zijn twee goede opties.
 
 ## Een cloudmap

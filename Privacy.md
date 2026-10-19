@@ -1,5 +1,7 @@
 # Privacy
 
-De vault staat op je eigen computer. Tijdens een gesprek leest je AI-programma de notities die het nodig heeft en stuurt die, net als de rest van het gesprek, naar je aanbieder. Zet er daarom geen wachtwoorden, pincodes of medische gegevens in.
+**English** | [Nederlands](Je-gegevens)
 
-Lees ook de **Let op** bij [Voor wie](Voor-wie): de kennisbasis is persoonlijk, en delen is op eigen risico.
+The vault lives on your own computer. During a conversation, your AI program reads the notes it needs and sends them, like the rest of the conversation, to your provider. So do not put passwords, PIN codes or medical data in it.
+
+Also read the **Note** on [Who is it for](Who-is-it-for): Kennisbasis is personal, and sharing it is at your own risk.

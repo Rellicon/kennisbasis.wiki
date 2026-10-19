@@ -1,5 +1,7 @@
 # Verwijderen
 
+[English](Uninstall) | **Nederlands**
+
 Vraag je assistent eerst: "zet de wekelijkse controle uit". Daarna:
 
 - **Als plugin in Claude:** verwijder de plugin via **Instellingen**, **Plug-ins**, of in de terminal met `/plugin uninstall kennisbasis@rellicon`.

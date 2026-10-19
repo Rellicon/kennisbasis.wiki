@@ -1,5 +1,7 @@
 # De vault
 
+[English](The-vault) | **Nederlands**
+
 Standaard staat alles in een map Workspace in je thuismap, met twee helften: `Knowledge` voor de kennis en `Drive` voor de bestanden. Ze hebben dezelfde indeling.
 
 ```
