@@ -13,6 +13,10 @@ De makkelijkste route. Je hebt Claude Pro of hoger nodig en de Claude-app voor M
 
 **Plugin toevoegen.** Dit doe je een keer, in het gewone Claude-venster:
 
+[![Video: de kennisbasis toevoegen in de Claude-app (10 seconden)](https://raw.githubusercontent.com/wiki/Rellicon/kennisbasis/media/install-claude.png)](https://raw.githubusercontent.com/wiki/Rellicon/kennisbasis/media/install-claude.mp4)
+
+*Klik op de afbeelding voor de video van 10 seconden.*
+
 1. Open in de zijbalk links **Customize** en ga naar het tabblad **Plugins**.
 2. Klik op **Add** en kies **Add marketplace**.
 3. Kies **Add from a repository** en vul in: `Rellicon/kennisbasis`
