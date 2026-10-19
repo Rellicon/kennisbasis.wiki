@@ -9,14 +9,14 @@ Standaard staat alles in een map Workspace in je thuismap, met twee helften: `Kn
     Over mij/Over mij.md                  wie je bent en hoe je wilt dat je assistent werkt
     Klanten/
       Klanten.md
-      bakkerij-de-gouden-korst/
-        bakkerij-de-gouden-korst.md       wie de klant is, contactpersonen, afspraken
-        nieuwe-website/
-          nieuwe-website.md               stand, besluiten, kennis, sessies
+      BakkerijDeGoudenKorst/
+        BakkerijDeGoudenKorst.md       wie de klant is, contactpersonen, afspraken
+        NieuweWebsite/
+          NieuweWebsite.md               stand, besluiten, kennis, sessies
     Projecten/
       Projecten.md
-      boek-schrijven/
-        boek-schrijven.md
+      BoekSchrijven/
+        BoekSchrijven.md
     Kennis/                               losse kennis: begrippen, personen, werkwijzen
     Sessies/                              per opgeslagen gesprek een korte notitie
     _Bijlagen/                            afbeeldingen die je in een notitie wilt zien
@@ -24,20 +24,20 @@ Standaard staat alles in een map Workspace in je thuismap, met twee helften: `Kn
     _Onderhoud/                           rapport van de wekelijkse controle
   Drive/                                  de bestanden
     Klanten/
-      bakkerij-de-gouden-korst/
-        nieuwe-website/
+      BakkerijDeGoudenKorst/
+        NieuweWebsite/
           offerte-2026.pdf
           logo.png
     Projecten/
-      boek-schrijven/
+      BoekSchrijven/
     Administratie/
 ```
 
-- **Klanten** is voor werk voor een ander: `Klanten/<klant>/<project>/`. **Projecten** is voor eigen werk en onderwerpen. Je kunt er een van gebruiken of allebei.
+- **Klanten** is voor werk voor een ander: `Klanten/<Klant>/<Project>/`. **Projecten** is voor eigen werk en onderwerpen. Je kunt er een van gebruiken of allebei.
 
-## Waarom kebab-case
+## Waarom PascalCase
 
-De mappen van klanten en projecten heten in kebab-case: kleine letters, woorden met een streepje, geen spaties (`bakkerij-de-gouden-korst`). Zulke namen vul je met de Tab-toets vanzelf aan, in de terminal en in Obsidian, zonder aanhalingstekens of fouten met hoofdletters. Ze breken ook niet in links, in cloudmappen of op een ander besturingssysteem. De nette naam staat als titel in de notitie zelf.
+De mappen van klanten en projecten heten in PascalCase: woorden aan elkaar, elk met een hoofdletter, geen spaties (`BakkerijDeGoudenKorst`). Zonder spaties vul je een naam met de Tab-toets vanzelf aan, in de terminal en in Obsidian, zonder aanhalingstekens. De hoofdletters houden de woorden leesbaar, en de naam breekt niet in links, in cloudmappen of op een ander besturingssysteem. De nette naam met spaties staat als titel in de notitie zelf.
 
 ## Waarom een aparte Drive
 
