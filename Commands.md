@@ -25,6 +25,6 @@ For the first ten times, the assistant now and then reminds you of `/catchup` an
 
 ## The weekly check
 
-A notebook gets messy if nobody keeps it up. During the intro, the assistant sets up a check that runs every week on its own, even when your AI program is closed. It updates the lists in your overview notes, repairs links and writes a short report in `_Onderhoud/laatste-controle.md`. Whatever it may not fix itself, `/catchup` mentions in your next conversation.
+A notebook gets messy if nobody keeps it up. During the intro, the assistant sets up a check that runs every week on its own, even when your AI program is closed. It updates the lists in your overview notes and the tables of definitions and people, repairs links and writes a short report in `_Onderhoud/laatste-controle.md`. Whatever it may not fix itself, `/catchup` mentions in your next conversation.
 
 On the Mac this uses the built-in scheduler (launchd), on Windows Task Scheduler, on Linux cron.

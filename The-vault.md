@@ -21,7 +21,9 @@ The vault template is in Dutch for now, so the folders have Dutch names. The tra
       Projecten.md
       BoekSchrijven/
         BoekSchrijven.md
-    Kennis/                               Knowledge: concepts, people, ways of working
+    Definities/                           Definitions: your own words, abbreviations and typos
+      Personen/                           People: who keeps coming back, with role and projects
+    Kennis/                               Knowledge: how something works, a way of working
     Sessies/                              Sessions: a short note per saved conversation
     _Bijlagen/                            Attachments: images you want to see in a note
     _Prullenbak/                          Trash: what can go; the assistant never really deletes anything
@@ -42,6 +44,16 @@ The vault template is in Dutch for now, so the folders have Dutch names. The tra
 ## Why PascalCase
 
 Client and project folders are named in PascalCase: words joined together, each with a capital, no spaces (`BakkerijDeGoudenKorst`). Without spaces you complete a name with the Tab key, in the terminal and in Obsidian, without quotes. The capitals keep the words readable, and the name does not break in links, in cloud folders or on another operating system. The proper name with spaces is the title inside the note itself.
+
+## Definitions and people
+
+Your assistant does not know what you mean by "the PO", the name of a program at work, or who "Kim" is. `Definities` is the translation table between you and your assistant. Each word gets a short note with what you mean, what else you call it, how you tend to mistype it, and which projects it belongs to. `Definities/Personen` does the same for the people who keep coming back: their role, their organisation, nicknames and projects.
+
+The weekly check turns those notes into two lookup tables. When you use a word or name the assistant does not place, it reads those tables before asking you. When it learns something new, it adds it. Say "put X in the definitions" or "add Kim to the people" to do it yourself.
+
+Contact details only go in when you ask for them. Someone you meet once, like a plumber for one job, belongs in the note of that project, not here.
+
+Vaults made with an older version get the offer once from `/catchup`.
 
 ## Why a separate Drive
 

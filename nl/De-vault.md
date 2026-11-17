@@ -19,7 +19,9 @@ Standaard staat alles in een map Workspace in je thuismap, met twee helften: `Kn
       Projecten.md
       BoekSchrijven/
         BoekSchrijven.md
-    Kennis/                               losse kennis: begrippen, personen, werkwijzen
+    Definities/                           jouw eigen woorden, afkortingen en tikfouten
+      Personen/                           wie steeds terugkomt, met rol en projecten
+    Kennis/                               hoe iets werkt: een werkwijze, een programma
     Sessies/                              per opgeslagen gesprek een korte notitie
     _Bijlagen/                            afbeeldingen die je in een notitie wilt zien
     _Prullenbak/                          wat weg mag; de assistent gooit nooit iets echt weg
@@ -40,6 +42,16 @@ Standaard staat alles in een map Workspace in je thuismap, met twee helften: `Kn
 ## Waarom PascalCase
 
 De mappen van klanten en projecten heten in PascalCase: woorden aan elkaar, elk met een hoofdletter, geen spaties (`BakkerijDeGoudenKorst`). Zonder spaties vul je een naam met de Tab-toets vanzelf aan, in de terminal en in Obsidian, zonder aanhalingstekens. De hoofdletters houden de woorden leesbaar, en de naam breekt niet in links, in cloudmappen of op een ander besturingssysteem. De nette naam met spaties staat als titel in de notitie zelf.
+
+## Definities en personen
+
+Je assistent weet niet wat jij bedoelt met "de PO", hoe een programma op je werk heet of wie "Kim" is. `Definities` is de vertaaltabel tussen jou en je assistent. Per woord een korte notitie: wat je ermee bedoelt, hoe je het ook noemt, hoe je het per ongeluk typt en bij welke projecten het hoort. `Definities/Personen` doet hetzelfde voor de mensen die steeds terugkomen: hun rol, organisatie, bijnamen en projecten.
+
+De wekelijkse controle maakt van die notities twee opzoektabellen. Gebruik je een woord of naam die de assistent niet plaatst, dan kijkt die eerst in de tabellen voor hij het vraagt. Leert hij iets nieuws, dan zet hij het erbij. Zelf doen kan ook: zeg "zet X in de definities" of "zet Kim bij de personen".
+
+Contactgegevens komen er alleen in als je daarom vraagt. Iemand die je een keer tegenkomt, zoals een loodgieter voor een klus, hoort hier niet maar in de notitie van dat project.
+
+Een vault die met een oudere versie is ingericht, krijgt het aanbod een keer van `/catchup`.
 
 ## Waarom een aparte Drive
 
